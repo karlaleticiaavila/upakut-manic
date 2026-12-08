@@ -1,0 +1,35 @@
+UPAKUT / MANIC — REVISIÓN DE FIDELIDAD A CANVA
+
+Esta carpeta es una COPIA DE PRUEBA. No reemplaza el sitio publicado en upakut.com.
+
+BASE DE DISEÑO
+- PDF Canva entregado por Karla: pág. 1 escritorio, pág. 2 móvil, pág. 3 menú, págs. 5–6 Manic Art.
+- No hay sustitución de logotipos de John por símbolos genéricos: la silueta negra usada en Contact proviene de su icono suministrado.
+- Clothing conserva secciones y orden: campaña, Coming Soon, About Us, Limited Edition y Contact.
+- MANIC ART conserva sección propia, collage de trenes, banda 1989, newsletter y colecciones.
+
+AJUSTES DE ESTA REVISIÓN
+- Corregido el desbordamiento horizontal causado por la tira de fotografías de About Us.
+- About Us móvil ahora está en el orden: mural, historia y tira continua.
+- Contact muestra el emblema original de UPAKUT en lugar del carácter genérico anterior.
+- Tercera gorra y camiseta blanca con laurel recuperadas como recortes de la captura de Canva. Son temporales y de baja resolución: sustituir por originales antes de publicar.
+- Imagen de canvas verde y mural de lettering rosa recuperados con la distribución del diseño.
+- Tren rojo de MANIC recuperado de una fotografía del propio proyecto anterior.
+- Se respetan las tallas y estados 'Out of stock' del diseño de Canva. No hay cantidades de stock verificadas.
+
+PENDIENTES
+- Obtener fotos en máxima resolución para los tres recortes de Canva.
+- John debe aprobar copy histórico y medidas reales de la tabla de tallas.
+- Precios, cantidades, pagos, formularios y newsletter NO están conectados: no se aceptan pedidos ni cobros.
+- No se compiló con npm en este entorno. Las imágenes de revisión se renderizaron desde la estructura JSX en un visualizador local de compatibilidad que NO prueba las interacciones de React/Vite. Comprobar en VS Code antes de integrar o publicar.
+
+EN LA COMPUTADORA WINDOWS (ABRIR COMO COPIA APARTE)
+1. Extraer ZIP en carpeta nueva.
+2. Abrir la carpeta upakut-canva-fiel-v3 en VS Code.
+3. Terminal: cd client
+4. Terminal: npm.cmd install
+5. Terminal: npm.cmd run dev
+6. Abrir http://localhost:5173/ y http://localhost:5173/manic-art
+7. No publicar ni reemplazar archivos del sitio live antes de aprobar el resultado visual.
+
+Credito: Website Design & Development by Karla Ávila

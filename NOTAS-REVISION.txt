@@ -1,0 +1,12 @@
+UPAKUT — corrección enfocada en los problemas que reportaste.
+
+- Quitado el emblema inventado de Contact y sustituido exclusivamente por un recorte del símbolo visible en TU propio PDF de Canva (no recreado por IA).
+- Los 3 archivos del slideshow Clothing son diferentes; sin elementos repetidos en el arreglo.
+- About Us muestra 3 fotografías diferentes sin crear copias extra de los archivos en el DOM y se desplazan automáticamente.
+- Manic Art usa 3 imágenes distintas en su slideshow.
+- Ajuste responsive del emblema de Contact para que no tape el formulario.
+- Se conservan tallas, agotados, catálogo y rutas.
+
+NO es todavía una reproducción perfecta de cada pixel de Canva y no se ha comprobado la compilación completa de Vite en este entorno. La vista estática se verificó a anchos 1440 y 390 pixeles con el navegador. Ningún cambio ha sido publicado.
+
+Abre la carpeta con VS Code, en Terminal: cd client; npm.cmd install; npm.cmd run dev.
