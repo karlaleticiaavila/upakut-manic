@@ -99,3 +99,6 @@ html,body,#root{max-width:100%;overflow-x:clip}
 @media(max-width:520px){.contact-mark-original{right:-100%}.contact-content{width:50%}}
 
 @media(max-width:520px){.contact-mark-original{right:-112%}}
+
+/* Original UPAKUT emblem, supplied by the founder; preserve its proportions. */
+.header-mark .upakut-original-mark{object-fit:contain;mix-blend-mode:multiply}
