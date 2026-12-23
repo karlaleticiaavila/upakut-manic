@@ -71,15 +71,20 @@ html,body,#root{max-width:100%;overflow-x:clip}
 .contact-content{width:min(540px,100%);max-width:100%}
 /* Large decorative contact emblem intentionally removed until exact original vector exists. */
 .contact-giant{display:none!important}
-/* Three UNIQUE original archive photographs, continuously circulating without clones. */
+/* Repeat the three original archive images only for a seamless visual loop. */
 .strip-window{position:relative;overflow:hidden;height:clamp(90px,11vw,155px)}
-.strip-track{display:block;position:relative;width:100%;height:100%;animation:none;gap:0}
-.strip-track img{position:absolute;top:0;left:0;width:calc(100% / 3 - 8px);height:100%;object-fit:cover;
- animation:upakut-circulate 24s linear infinite;animation-delay:calc(var(--i) * -8s);will-change:transform}
-@keyframes upakut-circulate{0%{transform:translateX(200%)}100%{transform:translateX(-100%)}}
+.strip-track{display:flex;position:relative;width:200%;height:100%;gap:0;animation:upakut-seamless 24s linear infinite;will-change:transform}
+.strip-group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:8px;padding-right:8px;width:50%;flex:0 0 50%;height:100%;min-width:0}
+.strip-track img{position:static;width:100%;height:100%;min-width:0;min-height:0;object-fit:cover;animation:none;transform:none}
+@keyframes upakut-seamless{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.strip-window[data-paused=true] .strip-track{animation-play-state:paused}
+.strip-control{position:absolute;right:7px;bottom:7px;z-index:2;width:30px;height:30px;border:1px solid #ffffffa0;border-radius:50%;background:#000b;color:white;font-size:14px;line-height:1;display:grid;place-items:center}
+.strip-control:focus-visible{outline:2px solid white;outline-offset:2px}
 @media(max-width:800px){.strip-window{height:110px}}
 @media(max-width:520px){.contact{min-height:320px}.contact-content{width:100%}.strip-window{height:95px}}
-@media(prefers-reduced-motion:reduce){.strip-track{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.strip-track img{position:static;width:100%;transform:none!important;animation:none!important}}
+@media(prefers-reduced-motion:reduce){.strip-track{width:100%;animation:none;transform:none;will-change:auto}.strip-group{width:100%;flex-basis:100%;padding-right:0}.strip-group[aria-hidden=true],.strip-control{display:none}}
+.manic-ending img{object-fit:contain}
+.manic-ending p{max-width:720px;margin-left:auto;margin-right:auto}
 
 /* The exact BLACK ANGULAR CONTACT EMBLEM is directly raster-extracted from the user's PDF Canva artwork;
    not generated and not redrawn. This replaces the incorrect logo from prior deliveries. */
